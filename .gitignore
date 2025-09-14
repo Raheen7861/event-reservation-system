@@ -1,0 +1,28 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment folder
+env/
+
+# Database
+db.sqlite3
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Docker files (optional, if you want to ignore them too)
+docker-compose.yml
+Dockerfile
+
+# Logs
+*.log
+
+# Python virtual environment
+*.env
